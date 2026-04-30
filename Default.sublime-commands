@@ -1,0 +1,23 @@
+[
+{"caption":"Selection: Expand to Quotes ‹❚›"                 , "command":"expand_selection_to_quotes","args":{"qp"   :true           }},
+{"caption":"Selection: Expand to Quotes '❚'"                 , "command":"expand_selection_to_quotes"                                 },
+{"caption":"Selection: Expand to Quotes.by.Scope"            , "command":"expand_selection_to_quotes","args":{"scope":true           }},
+{"caption":"Selection: Expand to Quotes ‹❚› (inclusive)"     , "command":"expand_selection_to_quotes","args":{"qp"   :true,"inc":true}},
+{"caption":"Selection: Expand to Quotes '❚' (inclusive)"     , "command":"expand_selection_to_quotes","args":{             "inc":true}},
+{"caption":"Selection: Expand to Quotes.by.Scope (inclusive)", "command":"expand_selection_to_quotes","args":{"scope":true,"inc":true}},
+
+{"caption":"ReadMe: Expand Selection to Quotes","command":"open_file","args":{"file":"${packages}/Expand Selection to Quotes/ReadMe.md"},},
+
+{"caption":"Preferences: Expand Selection to Quotes Key Bindings","command":"chain","args":{"commands":[
+  {"command":"open_file","args":{"file":"${packages}/Expand Selection to Quotes/Default (${platform}).sublime-keymap"}},
+  {"command":"open_file","args":{"file":"${packages}/User/Default (${platform}).sublime-keymap"   }},]}},
+{"caption":"Preferences: Expand Selection to Quotes Key Bindings (side-by-side)","command":"edit_settings","args":{
+  "base_file": "${packages}/Expand Selection to Quotes/Default (${platform}).sublime-keymap",
+  "default"  : "[\n$0\n]",},},
+{"caption":"Preferences: Expand Selection to Quotes","command":"chain","args":{"commands":[
+  {"command":"open_file","args":{"file":"${packages}/Expand Selection to Quotes/Expand Selection To Quotes.sublime-settings"}},
+  {"command":"open_file","args":{"file":"${packages}/User/Expand Selection To Quotes.sublime-settings"   }},]}},
+{"caption":"Preferences: Expand Selection to Quotes (side-by-side)","command":"edit_settings","args":{
+  "base_file": "${packages}/Expand Selection to Quotes/Expand Selection To Quotes.sublime-settings",
+  "default"  : "{\n$0\n}",},},
+]
